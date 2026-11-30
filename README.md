@@ -4,6 +4,12 @@ My project portfolio covers recruitment, HR operations, procurement, manufacturi
 
 This catalogue brings together projects tracked in my FlowForge work portfolio. Public repositories are linked where available. Some projects are internal applications, so their entries describe the workflow without publishing company data or internal access details.
 
+## Featured project: AI Bin
+
+**AI Bin (AI Dustbin Tracker)** is a kitchen food waste tracking project that brings camera images and scale readings into one review workflow. The dashboard shows a suggested food category, measured weight, and classification confidence. Staff can confirm or correct the result, and the dashboard summarizes daily waste and flags unusual drops for review.
+
+**Engineering focus:** camera and scale integration, AI-assisted classification, and human review of uncertain results. The project is listed as in progress in FlowForge.
+
 ## Explore the public code
 
 | Project | Focus | Repository |
@@ -94,7 +100,6 @@ A structured support workflow for request submission, assignment, status updates
 
 ## Ongoing work
 
-- **AI Dustbin Tracker:** tracked as in progress; a technical case study will follow verified implementation milestones.
 - **Recut Automation:** tracked as in progress; completed milestones and remaining scope will be documented separately.
 
 ## Reading this portfolio
