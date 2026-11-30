@@ -4,11 +4,19 @@ My project portfolio covers recruitment, HR operations, procurement, manufacturi
 
 This catalogue brings together projects tracked in my FlowForge work portfolio. Public repositories are linked where available. Some projects are internal applications, so their entries describe the workflow without publishing company data or internal access details.
 
-## Featured project: AI Bin
+## Featured projects
+
+### AI Bin
 
 **AI Bin (AI Dustbin Tracker)** is a kitchen food waste tracking project that brings camera images and scale readings into one review workflow. The dashboard shows a suggested food category, measured weight, and classification confidence. Staff can confirm or correct the result, and the dashboard summarizes daily waste and flags unusual drops for review.
 
 **Engineering focus:** camera and scale integration, AI-assisted classification, and human review of uncertain results. The project is listed as in progress in FlowForge.
+
+### Recut Automation
+
+A PowerShell prototype for the diamond recut workflow. It connects a browser-based work assignment step with the Advisor 5.3 Windows application. The prototype includes barcode field handling, file transfer into Advisor, and checks that fields were set correctly and the laser marking view has loaded.
+
+**Engineering focus:** Windows UI automation, verification at application boundaries, and operator interruption. FlowForge lists the project as in progress.
 
 ## Explore the public code
 
@@ -97,10 +105,6 @@ A laboratory workflow project covering fresh/recheck data, desktop-system import
 A structured support workflow for request submission, assignment, status updates, resolution, and feedback. The linked public repository contains the responsive web client and static host; its ticket API and WebSocket backend are separate components.
 
 **Engineering focus:** HTML, CSS, JavaScript, Express static hosting, REST/WebSocket integration, notification preferences, and feedback retry handling.
-
-## Ongoing work
-
-- **Recut Automation:** tracked as in progress; completed milestones and remaining scope will be documented separately.
 
 ## Reading this portfolio
 
